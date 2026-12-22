@@ -1,0 +1,6 @@
+{
+  "name": "DOCTORS SCHOOL",
+  "description": "المنصة الإلكترونية المتكاملة لمدرسة الدكاترة – DOCTORS SCHOOL / ÉCOLE DES DOCTEURS — معتمدة من وزارة التكوين والتعليم المهنيين وفق المرسوم التنفيذي رقم 04/2024.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
